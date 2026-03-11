@@ -1,6 +1,6 @@
 venv
 True.csv
 Fake.csv
-requirements.txt
+
 .ipynb_checkpoints
-.git
+.gitS
