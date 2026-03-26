@@ -5,6 +5,7 @@
 [![NLTK](https://img.shields.io/badge/Library-NLTK-blueviolet.svg)](https://www.nltk.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Framework-Scikit--Learn-orange.svg)](https://scikit-learn.org/)
 
+
 ## Executive Summary
 **FakeNewsDetection** is an NLP-driven classification system designed to distinguish between factual reporting and misinformation. In an era of digital saturation, the proliferation of "fake news" poses a significant threat to social cohesion and informed decision-making. 
 
